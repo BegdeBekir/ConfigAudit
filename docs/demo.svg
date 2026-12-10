@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="806" height="690" viewBox="0 0 806 690" role="img" aria-label="configaudit — sample configs (IOS, ASA, FortiGate, Junos, PAN-OS)">
+<rect width="806" height="690" rx="10" fill="#0d1117"/>
+<rect width="806" height="30" rx="10" fill="#161b22"/><rect y="20" width="806" height="10" fill="#161b22"/>
+<circle cx="18" cy="15" r="6" fill="#ff5f57"/><circle cx="38" cy="15" r="6" fill="#febc2e"/><circle cx="58" cy="15" r="6" fill="#28c840"/>
+<text x="403" y="19" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12">configaudit — sample configs (IOS, ASA, FortiGate, Junos, PAN-OS)</text>
+<g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" xml:space="preserve" style="white-space:pre">
+<text x="20" y="62"><tspan fill="#3fb950" font-weight="bold">$ </tspan><tspan fill="#e6edf3">configaudit configs/</tspan></text>
+<text x="20" y="89"><tspan fill="#79c0ff" font-weight="bold">FILE                  VENDOR     HOSTNAME    VERSION                            LINES  ISSUES</tspan></text>
+<text x="20" y="107"><tspan fill="#484f58">--------------------  ---------  ----------  ---------------------------------  -----  ------</tspan></text>
+<text x="20" y="125"><tspan fill="#c9d1d9">configs/core-sw1.txt  ios        CORE-SW1    15.2                               28     16</tspan></text>
+<text x="20" y="143"><tspan fill="#c9d1d9">configs/edge-asa.txt  asa        FW-EDGE     9.8(4)                             13     4</tspan></text>
+<text x="20" y="161"><tspan fill="#c9d1d9">configs/fw01.conf     fortigate  FGT-HQ      FGT60F-7.0.12-FW-build0523-230612  41     6</tspan></text>
+<text x="20" y="179"><tspan fill="#c9d1d9">configs/mx-edge.conf  junos      SRX-BRANCH  20.4R3                             25     8</tspan></text>
+<text x="20" y="197"><tspan fill="#c9d1d9">configs/pa-edge.xml   paloalto   PA-DC       10.1.0                             15     3</tspan></text>
+<text x="20" y="233"><tspan fill="#79c0ff" font-weight="bold">SEVERITY  TARGET                     FINDING</tspan></text>
+<text x="20" y="251"><tspan fill="#484f58">--------  -------------------------  ------------------------------------------------------------</tspan></text>
+<text x="20" y="269"><tspan fill="#ff5c5c" font-weight="bold">CRITICAL</tspan><tspan fill="#c9d1d9">  CORE-SW1 (core-sw1.txt)    SNMPv1/v2c community with write access</tspan></text>
+<text x="20" y="287"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      CORE-SW1 (core-sw1.txt)    Clear-text passwords in the configuration</tspan></text>
+<text x="20" y="305"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      CORE-SW1 (core-sw1.txt)    Cisco type 7 passwords (reversible)</tspan></text>
+<text x="20" y="323"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      CORE-SW1 (core-sw1.txt)    SNMPv1/v2c community that is a default name</tspan></text>
+<text x="20" y="341"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      CORE-SW1 (core-sw1.txt)    Telnet management enabled on the VTY lines</tspan></text>
+<text x="20" y="359"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      FGT-HQ (fw01.conf)         TELNET administration on interface wan1</tspan></text>
+<text x="20" y="377"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      FGT-HQ (fw01.conf)         Firewall policy 1 accepts any to any, all services</tspan></text>
+<text x="20" y="395"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      FW-EDGE (edge-asa.txt)     TELNET management allowed from any address</tspan></text>
+<text x="20" y="413"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      FW-EDGE (edge-asa.txt)     Firewall rule permits any to any</tspan></text>
+<text x="20" y="431"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      PA-DC (pa-edge.xml)        TELNET management enabled</tspan></text>
+<text x="20" y="449"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      PA-DC (pa-edge.xml)        Security rule 'allow-all' allows any to any, any application</tspan></text>
+<text x="20" y="467"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      SRX-BRANCH (mx-edge.conf)  Juniper $9$ secrets (reversible)</tspan></text>
+<text x="20" y="485"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      SRX-BRANCH (mx-edge.conf)  Telnet service enabled</tspan></text>
+<text x="20" y="503"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      SRX-BRANCH (mx-edge.conf)  SNMP community</tspan></text>
+<text x="20" y="521"><tspan fill="#f5d547" font-weight="bold">MEDIUM</tspan><tspan fill="#c9d1d9">    CORE-SW1 (core-sw1.txt)    MD5 (type 5) password hashes</tspan></text>
+<text x="20" y="539"><tspan fill="#f5d547" font-weight="bold">MEDIUM</tspan><tspan fill="#c9d1d9">    CORE-SW1 (core-sw1.txt)    VTY lines without an access-class</tspan></text>
+<text x="20" y="557"><tspan fill="#f5d547" font-weight="bold">MEDIUM</tspan><tspan fill="#c9d1d9">    CORE-SW1 (core-sw1.txt)    Plain HTTP management server enabled</tspan></text>
+<text x="20" y="575"><tspan fill="#f5d547" font-weight="bold">MEDIUM</tspan><tspan fill="#c9d1d9">    CORE-SW1 (core-sw1.txt)    No AAA (local line passwords only)</tspan></text>
+<text x="20" y="593"><tspan fill="#f5d547" font-weight="bold">MEDIUM</tspan><tspan fill="#c9d1d9">    CORE-SW1 (core-sw1.txt)    Access list permits any to any</tspan></text>
+<text x="20" y="611"><tspan fill="#f5d547" font-weight="bold">MEDIUM</tspan><tspan fill="#c9d1d9">    FGT-HQ (fw01.conf)         HTTP administration on interface wan1</tspan></text>
+<text x="20" y="629"><tspan fill="#f5d547" font-weight="bold">MEDIUM</tspan><tspan fill="#c9d1d9">    FGT-HQ (fw01.conf)         Administrator 'admin' has no trusted hosts</tspan></text>
+<text x="20" y="647"><tspan fill="#f5d547" font-weight="bold">MEDIUM</tspan><tspan fill="#c9d1d9">    FW-EDGE (edge-asa.txt)     SNMPv1/v2c community on the firewall</tspan></text>
+<text x="20" y="665"><tspan fill="#484f58" font-style="italic">… 15 more finding(s)</tspan></text>
+</g>
+</svg>

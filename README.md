@@ -4,6 +4,10 @@
 
 **Point it at configuration backups and get what a network-device review finds: clear-text and reversible passwords, SNMP communities, any-any rules, Telnet / HTTP management, missing AAA, logging and NTP.**
 
+![ConfigAudit — a real run](docs/demo.svg)
+
+<sub>A real run, recorded for this README — where it ran is in the window title and under [Tested against](#tested-against).</sub>
+
 Network devices are rarely scanned from the inside of their configuration — but the backup folder, the TFTP server or
 the NMS usually holds it. ConfigAudit reads configuration files (no device is contacted), recognises the platform and
 reviews it the way an auditor would:
